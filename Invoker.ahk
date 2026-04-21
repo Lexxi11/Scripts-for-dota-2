@@ -4,7 +4,7 @@
 #SingleInstance, force
 #Persistent
 
-;everything I do in here is assuming that the hotkeys for invoker are q for quas, e for wex, r for exort, f for ult, t and g are the spell buttons to cast
+;everything I do in here is assuming that the hotkeys for invoker are q for quas, w for wex, e for exort, r for invoke, d and f are the spell buttons to cast
 ;I recommend using quick casting in dota 2 for these to work faster
 ;7/5/17 UPDATE
 ;Added labels to all spells so they can be called with gosub to make easy combos
@@ -38,83 +38,83 @@ return
 coldsnap:
 SendInput, qqq
 Sleep, 50
-SendInput, f
+SendInput, r
 return
 
 
 ~f1::
 instantInvis:
-SendInput, qqe
+SendInput, qqw
 Sleep, 50
-SendInput, f
+SendInput, r
 Sleep, 50
 SendInput, eee
 Sleep, 300
-SendInput, t
+SendInput, d
 return
 
 
 ~9::
 iceWall:
-SendInput, qqr
+SendInput, qqe
 Sleep, 50
-SendInput, f
+SendInput, r
 return
 
 ~8::
 EMP:
-SendInput, eee
+SendInput, www
 Sleep, 50
-SendInput, f
+SendInput, r
 return
 
 ~2::
 tornado: 
-SendInput, eeq
+SendInput, wwq
 Sleep, 50
-SendInput, f
+SendInput, r
 return
 
 
 ~5::
 alacrity:
-SendInput, eer
+SendInput, wwe
 Sleep, 50
-SendInput, f
+SendInput, r
 Sleep, 100
-SendInput, !t
+SendInput, !d
 return
 
 
 ~4::
-sonicWave:
-SendInput, qer
+deafeningBlast:
+SendInput, qwe
 Sleep, 50
-SendInput, f
+SendInput, r
 return
 
 
 ~6::
 sunstrike:
-SendInput, rrr
+SendInput, eee
 Sleep, 50
-SendInput, f
+SendInput, r
 return
 
 
 ~7::
 forgedSpirits:
-SendInput, rrq
+SendInput, eeq
 Sleep, 50
-SendInput, f
+SendInput, r
 return
 
 
 ~3::
-meatball:
-SendInput, rre
+chaosMeteor:
+SendInput, eew
 Sleep, 50
-SendInput, f
+SendInput, r
 return
 
 ;COMBOS
@@ -126,25 +126,25 @@ SendInput, b
 Sleep, 50
 GoSub, sunstrike
 Sleep, 1000
-SendInput, t
+SendInput, d
 return
 
-;same with p
-~p::
+;same with mouse wheel up
+~WheelUp::
 fullCombo:
 ;set up emp then tornado
 ;click 8, then 2 to set up the spells
-SendInput, t
+SendInput, d
 Sleep, 400
-SendInput, g
+SendInput, f
 Sleep, 2200
-GoSub, meatball
+GoSub, chaosMeteor
 Sleep, 150
-SendInput, t
+SendInput, d
 Sleep, 1900
-GoSub, sonicWave
+GoSub, deafeningBlast
 Sleep, 150
-SendInput, t
+SendInput, d
 ;invoke meteor, then deafening blast
 return
 

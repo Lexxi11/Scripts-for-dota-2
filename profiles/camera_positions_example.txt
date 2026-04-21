@@ -1,0 +1,10 @@
+Recommended Dota 2 camera position binds (set these in Dota settings):
+- F3 = Camera Position 1 = Top Rune
+- F4 = Camera Position 2 = Bottom Rune
+- F5 = Camera Position 3 = Roshan
+- F7 = Camera Position 4 = Mid / River
+
+Notes:
+- F6 remains Screenshot (do not reuse).
+- F10 remains Console (do not reuse).
+- These are native Dota camera-position binds; AHK should not fake ally-hero direct targeting.
